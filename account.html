@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Личный кабинет — Меридиан</title>
+  <meta name="robots" content="noindex">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/tours.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/contacts-footer.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <svg class="logo__icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" fill="#0e6ba8"/>
+          <path d="M16 6 L19.5 16 L16 26 L12.5 16 Z" fill="#fff"/>
+          <circle cx="16" cy="16" r="2" fill="#ff6b5b"/>
+        </svg>
+        <span class="logo__text">Меридиан</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="index.html#popular" data-i18n="nav.destinations">Направления</a></li>
+          <li><a href="index.html#hot" data-i18n="nav.hot">Горячие туры</a></li>
+          <li><a href="index.html#about" data-i18n="nav.about">О нас</a></li>
+          <li><a href="index.html#contact" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Язык">
+          <button type="button" class="lang__btn" data-lang-switch="ru">RU</button>
+          <button type="button" class="lang__btn" data-lang-switch="en">EN</button>
+          <button type="button" class="lang__btn" data-lang-switch="be">BE</button>
+        </div>
+        <a href="account.html" class="header__account" id="header-account">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span data-i18n="header.login">Войти</span>
+        </a>
+      </div>
+      <button class="header__burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ AUTH ============ -->
+    <section class="account-section" id="auth-view" hidden>
+      <div class="container account-container">
+        <div class="auth">
+          <div class="auth__head">
+            <h1 class="auth__title" data-i18n="auth.title">Личный кабинет</h1>
+            <p class="auth__lead" data-i18n="auth.lead">Войдите, чтобы бронировать туры и следить за заявками.</p>
+          </div>
+
+          <div class="auth__tabs" role="tablist">
+            <button type="button" class="auth__tab is-active" data-tab="login" role="tab" aria-selected="true">
+              <span data-i18n="auth.tabLogin">Вход</span>
+            </button>
+            <button type="button" class="auth__tab" data-tab="register" role="tab" aria-selected="false">
+              <span data-i18n="auth.tabRegister">Регистрация</span>
+            </button>
+          </div>
+
+          <form class="auth__form" id="login-form" data-form="login" novalidate>
+            <label class="field">
+              <span data-i18n="auth.email">Email</span>
+              <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+            </label>
+            <label class="field">
+              <span data-i18n="auth.password">Пароль</span>
+              <input type="password" name="password" required autocomplete="current-password" minlength="6">
+            </label>
+            <button type="submit" class="btn btn--primary btn--block" data-i18n="auth.submitLogin">
+              Войти
+            </button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+
+          <form class="auth__form" id="register-form" data-form="register" hidden novalidate>
+            <label class="field">
+              <span data-i18n="auth.name">Имя</span>
+              <input type="text" name="name" required autocomplete="name">
+            </label>
+            <label class="field">
+              <span data-i18n="auth.email">Email</span>
+              <input type="email" name="email" required autocomplete="email">
+            </label>
+            <div class="form__row">
+              <label class="field">
+                <span data-i18n="auth.password">Пароль</span>
+                <input type="password" name="password" required autocomplete="new-password" minlength="6">
+              </label>
+              <label class="field">
+                <span data-i18n="auth.password2">Повторите пароль</span>
+                <input type="password" name="password2" required autocomplete="new-password" minlength="6">
+              </label>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block" data-i18n="auth.submitRegister">
+              Зарегистрироваться
+            </button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CABINET ============ -->
+    <section class="account-section" id="cabinet-view" hidden>
+      <div class="container account-container">
+        <div class="cabinet">
+          <header class="cabinet__head">
+            <div>
+              <span class="section__eyebrow" data-i18n="cabinet.eyebrow">Личный кабинет</span>
+              <h1 class="cabinet__title">
+                <span data-i18n="cabinet.hello">Привет,</span>
+                <span id="cabinet-name"></span>!
+              </h1>
+              <p class="cabinet__email" id="cabinet-email"></p>
+            </div>
+            <button type="button" class="btn btn--ghost btn--sm" id="logout-btn">
+              <span data-i18n="cabinet.logout">Выйти</span>
+            </button>
+          </header>
+
+          <nav class="cabinet__nav" aria-label="Разделы кабинета">
+            <button type="button" class="cabinet__tab is-active" data-cab-tab="bookings" aria-selected="true">
+              <span data-i18n="cabinet.tabBookings">Мои бронирования</span>
+            </button>
+            <button type="button" class="cabinet__tab" data-cab-tab="profile" aria-selected="false">
+              <span data-i18n="cabinet.tabProfile">Профиль</span>
+            </button>
+          </nav>
+
+          <div class="cabinet__panel" data-cab-panel="bookings">
+            <div class="bookings" id="bookings-list"></div>
+            <div class="cabinet__empty" id="bookings-empty" hidden>
+              <p data-i18n="cabinet.noBookings">Пока нет бронирований.</p>
+              <a href="index.html#catalog" class="btn btn--primary" data-i18n="cabinet.goTours">
+                Выбрать тур
+              </a>
+            </div>
+          </div>
+
+          <div class="cabinet__panel" data-cab-panel="profile" hidden>
+            <dl class="profile">
+              <div>
+                <dt data-i18n="profile.name">Имя</dt>
+                <dd id="profile-name"></dd>
+              </div>
+              <div>
+                <dt data-i18n="profile.email">Email</dt>
+                <dd id="profile-email"></dd>
+              </div>
+              <div>
+                <dt data-i18n="profile.registered">Дата регистрации</dt>
+                <dd id="profile-since"></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--light">
+          <svg class="logo__icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#fff"/>
+            <path d="M16 6 L19.5 16 L16 26 L12.5 16 Z" fill="#0e6ba8"/>
+            <circle cx="16" cy="16" r="2" fill="#ff6b5b"/>
+          </svg>
+          <span class="logo__text">Меридиан</span>
+        </a>
+        <p data-i18n="footer.about">Туры из Минска с 2013 года. Цены в BYN, поддержка 24/7.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Футер">
+        <div>
+          <h4 data-i18n="footer.company">Компания</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="crumbs.home">Главная</a></li>
+            <li><a href="index.html#about" data-i18n="nav.about">О нас</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <span data-i18n="footer.copy">© 2026 Меридиан. Все цены указаны в BYN.</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/page-account.js"></script>
+</body>
+</html>
