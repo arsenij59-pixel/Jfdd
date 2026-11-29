@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меридиан — туры из Минска | Цены в BYN</title>
+  <meta name="description" content="Туристическое агентство «Меридиан»: пляжные, семейные и авторские туры. Онлайн-подбор, бронирование, поддержка 24/7. Цены в BYN.">
+  <meta name="theme-color" content="#0e6ba8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/tours.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/contacts-footer.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Меридиан",
+    "url": "https://meridian.example",
+    "telephone": "+375291234567",
+    "priceRange": "от 950,00 BYN",
+    "currenciesAccepted": "BYN",
+    "address": {"@type":"PostalAddress","streetAddress":"пр. Независимости, 58","addressLocality":"Минск","addressCountry":"BY"}
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Меридиан — на главную">
+        <svg class="logo__icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" fill="#0e6ba8"/>
+          <path d="M16 6 L19.5 16 L16 26 L12.5 16 Z" fill="#fff"/>
+          <circle cx="16" cy="16" r="2" fill="#ff6b5b"/>
+        </svg>
+        <span class="logo__text">Меридиан</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#popular" data-i18n="nav.destinations">Направления</a></li>
+          <li><a href="#hot" data-i18n="nav.hot">Горячие туры</a></li>
+          <li><a href="#about" data-i18n="nav.about">О нас</a></li>
+          <li><a href="#reviews" data-i18n="nav.reviews">Отзывы</a></li>
+          <li><a href="#blog" data-i18n="nav.blog">Блог</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Язык">
+          <button type="button" class="lang__btn" data-lang-switch="ru">RU</button>
+          <button type="button" class="lang__btn" data-lang-switch="en">EN</button>
+          <button type="button" class="lang__btn" data-lang-switch="be">BE</button>
+        </div>
+        <a href="account.html" class="header__account" id="header-account">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span data-i18n="header.login">Войти</span>
+        </a>
+        <button type="button" class="btn btn--primary btn--sm" data-open-booking data-i18n="header.pick">
+          Подобрать тур
+        </button>
+      </div>
+
+      <button class="header__burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__eyebrow" data-reveal data-i18n="hero.eyebrow">Туристическое агентство · Минск</span>
+          <h1 class="hero__title">
+            <span class="hero__line" data-i18n="hero.line1">Путешествия,</span>
+            <span class="hero__line" data-i18n="hero.line2">которые остаются</span>
+            <span class="hero__line" data-i18n="hero.line3">с вами</span>
+          </h1>
+          <p class="hero__subtitle" data-reveal data-i18n="hero.subtitle">
+            Подберём тур под ваш бюджет и настроение. Цены — в белорусских рублях, без скрытых доплат.
+          </p>
+        </div>
+
+        <form class="search" id="hero-search" role="search" data-reveal>
+          <div class="search__field">
+            <label for="search-dest" data-i18n="search.where">Куда</label>
+            <select id="search-dest" name="destination"></select>
+          </div>
+          <div class="search__field">
+            <label for="search-date" data-i18n="search.when">Когда</label>
+            <input type="date" id="search-date" name="date">
+          </div>
+          <div class="search__field">
+            <label for="search-guests" data-i18n="search.guests">Туристы</label>
+            <select id="search-guests" name="guests">
+              <option data-i18n="search.g2a">2 взрослых</option>
+              <option data-i18n="search.g1a">1 взрослый</option>
+              <option data-i18n="search.g2a1c">2 + 1 ребёнок</option>
+              <option data-i18n="search.g2a2c">2 + 2 ребёнка</option>
+              <option data-i18n="search.g5">Группа 5+</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--primary search__submit">
+            <span data-i18n="search.submit">Найти тур</span>
+            <svg class="icon-arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </form>
+
+        <ul class="hero__trust" data-reveal>
+          <li><strong data-i18n="trust.years">12 лет</strong> <span data-i18n="trust.yearsLabel">на рынке</span></li>
+          <li><strong data-i18n="trust.clients">25 000+</strong> <span data-i18n="trust.clientsLabel">клиентов</span></li>
+          <li><strong data-i18n="trust.license">Лицензия</strong> <span data-i18n="trust.licenseLabel">Минтуризма</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="popular">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal data-i18n="popular.eyebrow">Направления</span>
+            <h2 class="section__title" data-reveal data-i18n="popular.title">Куда едут чаще всего</h2>
+          </div>
+          <a href="#catalog" class="link-arrow" data-reveal>
+            <span data-i18n="popular.all">Все туры</span>
+            <svg class="icon-arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+        <div class="grid grid--cards" id="popular-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="hot">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal data-i18n="hot.eyebrow">Специально для вас</span>
+            <h2 class="section__title" data-reveal data-i18n="hot.title">Горячие предложения</h2>
+          </div>
+          <div class="countdown" data-reveal aria-live="polite">
+            <span class="countdown__label" data-i18n="hot.timerLabel">До конца акции</span>
+            <div class="countdown__timer" id="countdown" role="timer">
+              <span data-unit="h">00</span>
+              <span data-unit="m">00</span>
+              <span data-unit="s">00</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid--cards" id="hot-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal data-i18n="catalog.eyebrow">Каталог</span>
+            <h2 class="section__title" data-reveal data-i18n="catalog.title">Все туры</h2>
+          </div>
+          <span class="catalog__count" id="catalog-count" data-reveal></span>
+        </div>
+
+        <form class="filters" id="filters" role="search" aria-label="Фильтры туров">
+          <div class="filters__row">
+            <div class="filters__group">
+              <label for="filters-search" class="visually-hidden" data-i18n="filters.searchLabel">Поиск</label>
+              <input type="search" id="filters-search" class="filters__search" placeholder="Страна или город…" autocomplete="off" data-i18n-placeholder="filters.searchPlaceholder">
+            </div>
+            <div class="filters__group">
+              <label for="filters-budget" class="filters__label" data-i18n="filters.budget">Бюджет, BYN</label>
+              <select id="filters-budget">
+                <option value="all" data-i18n="filters.budgetAll">Любой</option>
+                <option value="0-1000" data-i18n="filters.budget1">до 1 000,00 BYN</option>
+                <option value="1000-2500" data-i18n="filters.budget2">1 000,00 – 2 500,00 BYN</option>
+                <option value="2500-5000" data-i18n="filters.budget3">2 500,00 – 5 000,00 BYN</option>
+                <option value="5000+" data-i18n="filters.budget4">от 5 000,00 BYN</option>
+              </select>
+            </div>
+            <div class="filters__group">
+              <label for="filters-sort" class="filters__label" data-i18n="filters.sort">Сортировка</label>
+              <select id="filters-sort">
+                <option value="popular" data-i18n="filters.sortPopular">По популярности</option>
+                <option value="price-asc" data-i18n="filters.sortCheap">Сначала дешевле</option>
+                <option value="price-desc" data-i18n="filters.sortExp">Сначала дороже</option>
+                <option value="rating" data-i18n="filters.sortRating">По рейтингу</option>
+              </select>
+            </div>
+          </div>
+          <div class="filters__chips" role="group" aria-label="Тип отдыха">
+            <button type="button" class="chip is-active" data-type="all" data-i18n="chips.all">Все</button>
+            <button type="button" class="chip" data-type="Пляжный" data-i18n="chips.beach">Пляжный</button>
+            <button type="button" class="chip" data-type="Семейный" data-i18n="chips.family">Семейный</button>
+            <button type="button" class="chip" data-type="Городской" data-i18n="chips.city">Городской</button>
+            <button type="button" class="chip" data-type="Активный" data-i18n="chips.active">Активный</button>
+            <button type="button" class="chip" data-type="Премиум" data-i18n="chips.premium">Премиум</button>
+          </div>
+        </form>
+
+        <div class="grid grid--cards" id="catalog-grid"></div>
+        <p class="catalog__empty" id="catalog-empty" hidden data-i18n="catalog.empty">
+          Ничего не нашлось. Попробуйте изменить фильтры.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="about">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal data-i18n="about.eyebrow">Почему мы</span>
+            <h2 class="section__title" data-reveal data-i18n="about.title">Надёжность, которую видно</h2>
+          </div>
+        </div>
+        <div class="features">
+          <article class="feature" data-reveal>
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M8.5 12l2.5 2.5L16 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 data-i18n="features.f1.t">Лицензия и гарантии</h3>
+            <p data-i18n="features.f1.d">Работаем по лицензии Минтуризма. Все документы — официально.</p>
+          </article>
+          <article class="feature" data-reveal>
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 data-i18n="features.f2.t">Поддержка 24/7</h3>
+            <p data-i18n="features.f2.d">На связи в пути: поможем с отелем и любым вопросом.</p>
+          </article>
+          <article class="feature" data-reveal>
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <path d="M3 12h18M12 3v18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <h3 data-i18n="features.f3.t">Цены в BYN</h3>
+            <p data-i18n="features.f3.d">Все цены — в белорусских рублях, без скрытых комиссий.</p>
+          </article>
+          <article class="feature" data-reveal>
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <path d="M4 20V10l8-6 8 6v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 data-i18n="features.f4.t">Проверенные отели</h3>
+            <p data-i18n="features.f4.d">Лично отбираем отели и партнёров — только проверенное.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal data-i18n="reviews.eyebrow">Отзывы</span>
+            <h2 class="section__title" data-reveal data-i18n="reviews.title">Что говорят клиенты</h2>
+          </div>
+        </div>
+        <div class="grid grid--reviews" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="blog">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal data-i18n="blog.eyebrow">Гид</span>
+            <h2 class="section__title" data-reveal data-i18n="blog.title">Читайте перед поездкой</h2>
+          </div>
+        </div>
+        <div class="grid grid--blog" id="blog-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" data-reveal data-i18n="faq.eyebrow">Вопросы и ответы</span>
+            <h2 class="section__title" data-reveal data-i18n="faq.title">Частые вопросы</h2>
+          </div>
+        </div>
+        <div class="faq" id="faq-list"></div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="contact">
+      <div class="container contact">
+        <div class="contact__info">
+          <span class="section__eyebrow" data-reveal data-i18n="contact.eyebrow">Контакты</span>
+          <h2 class="section__title" data-reveal data-i18n="contact.title">Обсудим вашу поездку?</h2>
+          <p class="contact__lead" data-reveal data-i18n="contact.lead">
+            Оставьте заявку — перезвоним в течение 15 минут.
+          </p>
+          <ul class="contact__list" data-reveal>
+            <li><span data-i18n="contact.address">Адрес</span><strong>Минск, пр. Независимости, 58</strong></li>
+            <li><span data-i18n="contact.phone">Телефон</span><a href="tel:+375291234567">+375 (29) 123-45-67</a></li>
+            <li><span data-i18n="contact.email">Email</span><a href="mailto:hello@meridian.by">hello@meridian.by</a></li>
+            <li><span data-i18n="contact.messengers">Мессенджеры</span><strong>Telegram · Viber · WhatsApp</strong></li>
+          </ul>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+          <h3 class="form__title" data-i18n="contact.formTitle">Заявка на подбор тура</h3>
+          <div class="form__row">
+            <label class="field">
+              <span data-i18n="form.name">Имя</span>
+              <input type="text" name="name" required autocomplete="name">
+            </label>
+            <label class="field">
+              <span data-i18n="form.phone">Телефон</span>
+              <input type="tel" name="phone" required autocomplete="tel" placeholder="+375 (__) ___-__-__">
+            </label>
+          </div>
+          <label class="field">
+            <span data-i18n="form.comment">Комментарий</span>
+            <textarea name="comment" rows="3"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block" data-i18n="form.submit">
+            Отправить заявку
+          </button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--light">
+          <svg class="logo__icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#fff"/>
+            <path d="M16 6 L19.5 16 L16 26 L12.5 16 Z" fill="#0e6ba8"/>
+            <circle cx="16" cy="16" r="2" fill="#ff6b5b"/>
+          </svg>
+          <span class="logo__text">Меридиан</span>
+        </a>
+        <p data-i18n="footer.about">Туры из Минска с 2013 года. Цены в BYN, поддержка 24/7.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Футер">
+        <div>
+          <h4 data-i18n="footer.company">Компания</h4>
+          <ul>
+            <li><a href="#about" data-i18n="nav.about">О нас</a></li>
+            <li><a href="#reviews" data-i18n="nav.reviews">Отзывы</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Контакты</a></li>
+            <li><a href="account.html" data-i18n="footer.account">Личный кабинет</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.tours">Туры</h4>
+          <ul>
+            <li><a href="#popular" data-i18n="nav.destinations">Направления</a></li>
+            <li><a href="#hot" data-i18n="nav.hot">Горячие туры</a></li>
+            <li><a href="#catalog" data-i18n="catalog.title">Все туры</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.legal">Правовое</h4>
+          <ul>
+            <li><a href="#" data-i18n="footer.terms">Условия бронирования</a></li>
+            <li><a href="#" data-i18n="footer.refund">Оплата и возврат</a></li>
+            <li><a href="#" data-i18n="footer.privacy">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <span data-i18n="footer.copy">© 2026 Меридиан. Все цены указаны в BYN.</span>
+      <span>УНП 123456789 · Лицензия № 000123</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/page-index.js"></script>
+</body>
+</html>
